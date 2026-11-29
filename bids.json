@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-11-28T19:40:54.334513Z",
-  "count": 2094,
+  "generated_at": "2026-11-29T20:00:05.752540Z",
+  "count": 2093,
   "open_count": 24,
   "sources": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.cincinnati-oh.gov/noncms/cmgr/business-opportunities/",
       "kind": "cincinnati",
       "status": "success",
-      "count": 1721,
+      "count": 1720,
       "open_count": 4
     },
     {
@@ -18,10 +18,9 @@
       "name": "Sanitation District No. 1",
       "url": "https://www.sd1.org/bids.aspx",
       "kind": "civicplus",
-      "status": "stale",
+      "status": "success",
       "count": 136,
-      "open_count": 4,
-      "error": "<urlopen error timed out>"
+      "open_count": 4
     },
     {
       "source_id": "florence-ky-bids",
@@ -37,10 +36,9 @@
       "name": "City of Newport",
       "url": "https://www.newportky.gov/bids.aspx",
       "kind": "civicplus",
-      "status": "stale",
+      "status": "success",
       "count": 49,
-      "open_count": 0,
-      "error": "<urlopen error timed out>"
+      "open_count": 0
     },
     {
       "source_id": "kenton-county-ky-bids",
@@ -3891,26 +3889,6 @@
       "source_url": "https://www.cincinnati-oh.gov/noncms/cmgr/business-opportunities/",
       "document_code": "RFQ",
       "department_id": "400"
-    },
-    {
-      "record_id": "cincinnati-business-opportunities:221A911527",
-      "source_id": "cincinnati-business-opportunities",
-      "bid_number": "221A911527",
-      "status": "Awarded",
-      "project_name": "TERM CONTRACT FOR SALE OF SCRAP METAL",
-      "department": "Various Agencies",
-      "buyer": "Lashaun Marshall",
-      "procurement_type": "Invitation to Bid",
-      "inclusion": "None published",
-      "due_at": "2021-11-29T12:00:00-05:00",
-      "due_display": "11/29/2021 12:00 PM",
-      "is_open": false,
-      "awarded_contractor": "None published",
-      "match_type": "Other public bid",
-      "source": "City of Cincinnati",
-      "source_url": "https://www.cincinnati-oh.gov/noncms/cmgr/business-opportunities/",
-      "document_code": "ITB",
-      "department_id": "107"
     },
     {
       "record_id": "cincinnati-business-opportunities:RFI998CMOCHATBOT",
