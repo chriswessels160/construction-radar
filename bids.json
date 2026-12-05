@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-04T20:22:59.920582Z",
+  "generated_at": "2026-12-05T19:57:03.235968Z",
   "count": 2108,
-  "open_count": 31,
+  "open_count": 30,
   "sources": [
     {
       "source_id": "cincinnati-business-opportunities",
@@ -11,7 +11,7 @@
       "kind": "cincinnati",
       "status": "success",
       "count": 1736,
-      "open_count": 21
+      "open_count": 20
     },
     {
       "source_id": "nky-sd1-bids",
@@ -28082,7 +28082,7 @@
       "inclusion": "None published",
       "due_at": "2026-12-04T16:00:00-05:00",
       "due_display": "12/04/2026 4:00 PM",
-      "is_open": true,
+      "is_open": false,
       "awarded_contractor": "None published",
       "match_type": "Construction match",
       "source": "City of Cincinnati",
