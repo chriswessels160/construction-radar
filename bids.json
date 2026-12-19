@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-18T17:27:04.466373Z",
+  "generated_at": "2026-12-19T16:35:42.677991Z",
   "count": 2085,
   "open_count": 8,
   "sources": [
@@ -36773,24 +36773,6 @@
       "source_url": "https://www.sd1.org/bids.aspx?bidID=219"
     },
     {
-      "record_id": "florence-ky-bids:12-18-26-telecommunications-franchise-request-for-bids",
-      "source_id": "florence-ky-bids",
-      "bid_number": "Not published",
-      "status": "Accepting Bids",
-      "project_name": "Telecommunications Franchise Request for Bids",
-      "department": "City of Florence",
-      "buyer": "Unknown",
-      "procurement_type": "Unknown",
-      "inclusion": "None published",
-      "due_at": "2026-12-18T00:00:00-05:00",
-      "due_display": "12-18-26",
-      "is_open": false,
-      "awarded_contractor": "None published",
-      "match_type": "Other public bid",
-      "source": "City of Florence",
-      "source_url": "https://florence-ky.gov/wp-content/uploads/2026/12/Telecommunications-RFP.pdf"
-    },
-    {
       "record_id": "florence-ky-bids:12-18-25-office-building-a-renovations-at-8020-veterans-memorial-drive",
       "source_id": "florence-ky-bids",
       "bid_number": "Not published",
@@ -37612,6 +37594,24 @@
       "inclusion": "None published",
       "due_at": "2026-12-17T00:00:00-05:00",
       "due_display": "12-17-26",
+      "is_open": false,
+      "awarded_contractor": "None published",
+      "match_type": "Other public bid",
+      "source": "City of Florence",
+      "source_url": "https://florence-ky.gov/publication-of-bid-solicitations-enacted-ordinances/"
+    },
+    {
+      "record_id": "florence-ky-bids:12-18-26-telecommunications-franchise-request-for-bids",
+      "source_id": "florence-ky-bids",
+      "bid_number": "Not published",
+      "status": "Closed",
+      "project_name": "Telecommunications Franchise Request for Bids",
+      "department": "City of Florence",
+      "buyer": "Unknown",
+      "procurement_type": "Unknown",
+      "inclusion": "None published",
+      "due_at": "2026-12-18T00:00:00-05:00",
+      "due_display": "12-18-26",
       "is_open": false,
       "awarded_contractor": "None published",
       "match_type": "Other public bid",
