@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-26T17:22:54.975480Z",
+  "generated_at": "2026-12-27T17:51:33.836200Z",
   "count": 2088,
   "open_count": 19,
   "sources": [
@@ -84,10 +84,9 @@
       "name": "Northern Kentucky University",
       "url": "https://www.nkuplanroom.com/View/ViewJobList.aspx?group_id=public_all",
       "kind": "nku",
-      "status": "failed",
+      "status": "success",
       "count": 0,
-      "open_count": 0,
-      "error": "HTTP Error 503: Service Unavailable"
+      "open_count": 0
     }
   ],
   "bids": [
