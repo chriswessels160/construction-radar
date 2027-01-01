@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-31T19:34:30.600923Z",
-  "count": 2088,
-  "open_count": 22,
+  "generated_at": "2027-01-01T19:30:39.367283Z",
+  "count": 2089,
+  "open_count": 23,
   "sources": [
     {
       "source_id": "cincinnati-business-opportunities",
@@ -10,8 +10,8 @@
       "url": "https://www.cincinnati-oh.gov/noncms/cmgr/business-opportunities/",
       "kind": "cincinnati",
       "status": "success",
-      "count": 1712,
-      "open_count": 16
+      "count": 1713,
+      "open_count": 17
     },
     {
       "source_id": "nky-sd1-bids",
@@ -32631,26 +32631,6 @@
       "department_id": "400"
     },
     {
-      "record_id": "cincinnati-business-opportunities:273C909408A",
-      "source_id": "cincinnati-business-opportunities",
-      "bid_number": "273C909408A",
-      "status": "Accepting Bids",
-      "project_name": "Sinton Campus Renovation",
-      "department": "PARKS",
-      "buyer": "Margaret Elkanick",
-      "procurement_type": "Invitation to Bid",
-      "inclusion": "MBE 8%, WBE 6%",
-      "due_at": "2027-01-05T12:00:00-05:00",
-      "due_display": "01/05/2027 12:00 PM",
-      "is_open": true,
-      "awarded_contractor": "None published",
-      "match_type": "Construction match",
-      "source": "City of Cincinnati",
-      "source_url": "https://www.cincinnati-oh.gov/noncms/cmgr/business-opportunities/",
-      "document_code": "ITB",
-      "department_id": "200"
-    },
-    {
       "record_id": "cincinnati-business-opportunities:273C909418",
       "source_id": "cincinnati-business-opportunities",
       "bid_number": "273C909418",
@@ -34069,6 +34049,46 @@
       "source_url": "https://www.cincinnati-oh.gov/noncms/cmgr/business-opportunities/",
       "document_code": "RFQ",
       "department_id": "400"
+    },
+    {
+      "record_id": "cincinnati-business-opportunities:273C909408A",
+      "source_id": "cincinnati-business-opportunities",
+      "bid_number": "273C909408A",
+      "status": "Accepting Bids",
+      "project_name": "Sinton Campus Renovation",
+      "department": "PARKS",
+      "buyer": "Margaret Elkanick",
+      "procurement_type": "Invitation to Bid",
+      "inclusion": "MBE 8%, WBE 6%",
+      "due_at": "2027-01-07T12:00:00-05:00",
+      "due_display": "01/07/2027 12:00 PM",
+      "is_open": true,
+      "awarded_contractor": "None published",
+      "match_type": "Construction match",
+      "source": "City of Cincinnati",
+      "source_url": "https://www.cincinnati-oh.gov/noncms/cmgr/business-opportunities/",
+      "document_code": "ITB",
+      "department_id": "200"
+    },
+    {
+      "record_id": "cincinnati-business-opportunities:273C919388",
+      "source_id": "cincinnati-business-opportunities",
+      "bid_number": "273C919388",
+      "status": "Accepting Bids",
+      "project_name": "Geier Esplanade Fence Repair REBID",
+      "department": "PARKS",
+      "buyer": "Margaret Elkanick",
+      "procurement_type": "Invitation to Bid",
+      "inclusion": "None published",
+      "due_at": "2027-01-21T12:00:00-05:00",
+      "due_display": "01/21/2027 12:00 PM",
+      "is_open": true,
+      "awarded_contractor": "None published",
+      "match_type": "Construction match",
+      "source": "City of Cincinnati",
+      "source_url": "https://www.cincinnati-oh.gov/noncms/cmgr/business-opportunities/",
+      "document_code": "ITB",
+      "department_id": "200"
     },
     {
       "record_id": "cincinnati-business-opportunities:2022-011",
